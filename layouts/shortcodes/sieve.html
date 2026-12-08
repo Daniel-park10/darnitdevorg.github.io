@@ -1,0 +1,35 @@
+<figure class="sieve" aria-label="How Darnit checks one control, step by step">
+  <div class="cats cats--steps">
+    <div class="cat">
+      <span class="cat__code">1 · file_exists</span>
+      <h3>File exists?</h3>
+      <p>Looks for a file such as <code>SECURITY.md</code> or <code>LICENSE</code>.</p>
+      <span class="cat__verdict cat__verdict--fail">can say FAIL</span>
+    </div>
+    <div class="cat">
+      <span class="cat__code">2 · regex</span>
+      <h3>Pattern</h3>
+      <p>Looks for words inside a file, like "licensed under".</p>
+      <span class="cat__verdict cat__verdict--fail">can say FAIL</span>
+    </div>
+    <div class="cat">
+      <span class="cat__code">3 · exec</span>
+      <h3>Tool or API</h3>
+      <p>Runs a tool like zizmor, or asks GitHub for the real setting.</p>
+      <span class="cat__verdict cat__verdict--pass">can say PASS or FAIL</span>
+    </div>
+    <div class="cat">
+      <span class="cat__code">4 · llm_eval</span>
+      <h3>AI model</h3>
+      <p>Reads the docs the way a person would. A "yes" becomes a candidate.</p>
+      <span class="cat__verdict">decides nothing</span>
+    </div>
+    <div class="cat">
+      <span class="cat__code">5 · manual</span>
+      <h3>Person</h3>
+      <p>A maintainer confirms the candidate, and the PASS is marked as theirs.</p>
+      <span class="cat__verdict">confirms</span>
+    </div>
+  </div>
+  <figcaption>The first step that is allowed to decide, decides. If none can, the control stays WARN or PENDING.</figcaption>
+</figure>

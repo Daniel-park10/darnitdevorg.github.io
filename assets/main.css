@@ -984,6 +984,64 @@ pre .prompt {
       color: inherit;
     }
   }
+  .sieve {
+    margin: 28px 0;
+    .cats {
+      margin-block: 0;
+    }
+    .cats--steps {
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .cat {
+      display: flex;
+      flex-direction: column;
+      padding: 16px;
+    }
+    .cat h3 {
+      margin: 0 0 5px;
+      font-size: var(--font-size-s);
+      line-height: var(--line-height-s);
+    }
+    .cat p {
+      margin: 0 0 12px;
+      font-size: var(--font-size-xxs);
+      line-height: 17px;
+    }
+    .cat code {
+      font-size: 1em;
+      padding: 0;
+      background: transparent;
+    }
+    .cat__verdict {
+      margin-top: auto;
+      font-family: var(--font-family-mono);
+      font-size: var(--font-size-xxs);
+      line-height: var(--line-height-xxs);
+      color: var(--color-ink-3);
+    }
+    .cat__verdict--pass {
+      color: var(--color-teal);
+    }
+    .cat__verdict--fail {
+      color: var(--color-red);
+    }
+    figcaption {
+      margin-top: 10px;
+      font-size: var(--font-size-xs);
+      line-height: var(--line-height-xs);
+      color: var(--color-ink-2);
+    }
+  }
+  @media (max-width: 900px) {
+    .sieve .cats--steps {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 500px) {
+    .sieve .cats--steps {
+      grid-template-columns: 1fr;
+    }
+  }
   table {
     width: 100%;
     margin-block: 24px;
